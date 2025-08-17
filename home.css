@@ -1,0 +1,41 @@
+header {
+    position: relative;
+    width: 100%;
+    height: 10px;
+    background-color: #201e1e;
+    box-shadow: 0 1px 10px 0 rgba(0, 0, 0, 0.3);
+    z-index: 1;
+}
+header .container {
+    width: 90%;
+    margin: auto;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+}
+header .navBar ul li {
+    display: inline-block;
+    margin: 0 5px;
+}
+
+header .navBar ul li a {
+    color: black;
+    font-size: 16px;
+    font-family: "Poppins", sans-serif;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+header .navBar ul li a.active {
+    color: #ffa500;
+}
+
+header .navBar ul li a:hover {
+    color: #57cb9b;}
+
+
+    img{
+        display: block;
+    width: 150px;
+margin:auto
+    }
